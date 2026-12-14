@@ -13,14 +13,14 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 11.5h | 92.3h | 398.1h | ~2472h* |
-| Input activity (Mac) | 6.9h | 43.2h | 147.2h | ~1901h* |
-| Interactive human attention | 10.3h | 64.3h | 186.5h | 324.6h |
-| Interactive AI generation | 1.6h | 34.9h | 112.4h | 227.3h |
+| Screen time (Mac) | 2.4h | 86.9h | 379.5h | ~2472h* |
+| Input activity (Mac) | 0.2h | 43.3h | 146.7h | ~1846h* |
+| Interactive human attention | 0.1h | 60.0h | 185.1h | 324.6h |
+| Interactive AI generation | 0.1h | 33.3h | 112.5h | 227.4h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 0.0h | 0.0h | 0.0h | 5.4h |
-| Additive observed work | 11.9h | 99.2h | 298.9h | 557.3h |
-| Interactive sessions | 7 | 588 | 1,869 | 2,056 |
+| Additive observed work | 0.2h | 93.3h | 297.6h | 557.4h |
+| Interactive sessions | 1 | 548 | 1,869 | 2,056 |
 | Worker sessions | 0 | 0 | 0 | 60 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
@@ -31,7 +31,7 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 251 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 252 days of local assistant session history (not extrapolated)._
 
 _Assistant session sources: Antigravity CLI (agy), Claude Code, Codex, OpenCode._
 
@@ -111,7 +111,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-13 23:09 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-14 00:11 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
