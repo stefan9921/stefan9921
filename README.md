@@ -14,13 +14,13 @@
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
 | Screen time (Mac) | unavailable | unavailable | unavailable | unavailable |
-| Input activity (Mac) | 0.2h | 43.3h | 146.7h | ~1846h* |
-| Interactive human attention | 0.1h | 60.0h | 185.1h | 324.6h |
-| Interactive AI generation | 0.1h | 33.3h | 112.5h | 227.4h |
+| Input activity (Mac) | 10.6h | 45.7h | 145.8h | ~1905h* |
+| Interactive human attention | 10.5h | 61.5h | 184.2h | 335.2h |
+| Interactive AI generation | 1.4h | 25.4h | 109.3h | 228.8h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 0.0h | 0.0h | 0.0h | 5.4h |
-| Additive observed work | 0.2h | 93.3h | 297.6h | 557.4h |
-| Interactive sessions | 2 | 548 | 1,869 | 2,056 |
+| Additive observed work | 11.9h | 86.9h | 293.5h | 569.4h |
+| Interactive sessions | 23 | 413 | 1,877 | 2,077 |
 | Worker sessions | 0 | 0 | 0 | 60 |
 
 _Screen time from unavailable; collection status: unavailable._
@@ -31,7 +31,7 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 252 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 253 days of local assistant session history (not extrapolated)._
 
 _Assistant session sources: Antigravity CLI (agy), Claude Code, Codex, OpenCode._
 
@@ -111,7 +111,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-14 21:52 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-15 00:57 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
