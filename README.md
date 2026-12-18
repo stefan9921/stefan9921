@@ -39,24 +39,24 @@ _Assistant session sources: Antigravity CLI (agy), Claude Code, Codex, OpenCode.
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 62,515 | 664K | 36.1M | 11,682.5M | 404.3M | 96.6% | 1,379 | 40.9h |
-| claude-fable-5-2 | 5,582 | 172K | 7.3M | 1,086.6M | 52.1M | 95.4% | 266 | 2.8h |
-| claude-sonnet-5-5 | 3,266 | 6K | 1.2M | 345.6M | 14.4M | 96.0% | 203 | 1.5h |
+| claude-opus-5-5 | 62,480 | 664K | 36.0M | 11,673.3M | 404.0M | 96.6% | 1,379 | 40.9h |
+| claude-fable-5-2 | 5,571 | 172K | 7.3M | 1,085.2M | 52.0M | 95.4% | 266 | 2.8h |
+| claude-sonnet-5-5 | 3,226 | 6K | 1.2M | 344.3M | 14.3M | 96.0% | 203 | 1.4h |
 | gpt-6.2-sol | 485 | 2.6M | 95K | 20.8M | 0 | 88.8% | 46 | 1.0h |
 | gpt-5.6-sol | 283 | 1.1M | 115K | 27.0M | 0 | 96.0% | 4 | 0.3h |
 | claude-haiku-5-5 | 169 | 346 | 451K | 3.1M | 2.6M | 54.3% | 16 | 0.1h |
 | claude-fable-5-1 | 68 | 1K | 59K | 12.4M | 384K | 97.0% | 1 | 0.1h |
 | gemini-4-hydrogen | 10 | 51K | 6K | 245K | 0 | 82.7% | 1 | 0.0h |
 | claude-opus-4-8 | 1 | 2 | 3K | 18K | 42K | 30.3% | 1 | 0.0h |
-| **Total** | **72,379** | **4.6M** | **45.4M** | **13,178.6M** | **474.0M** | **96.5%** | **1,864** | **46.8h** |
+| **Total** | **72,293** | **4.6M** | **45.3M** | **13,166.7M** | **473.4M** | **96.5%** | **1,864** | **46.7h** |
 
-_13,702.8M total tokens processed. 96.5% cache hit rate._
+_13,690.2M total tokens processed. 96.5% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 72,024 | 685K | 42.0M | 13,914.3M | 462.8M | 96.8% | 1,431 | 48.1h |
+| claude-opus-5-5 | 72,037 | 685K | 42.0M | 13,918.3M | 462.8M | 96.8% | 1,431 | 48.1h |
 | claude-fable-5-2 | 7,117 | 176K | 9.9M | 1,548.5M | 66.0M | 95.9% | 278 | 4.3h |
 | claude-opus-4-7 | 4,244 | 7K | 3.3M | 548.9M | 29.5M | 94.9% | 61 | 66.5h |
 | claude-sonnet-5-5 | 3,414 | 7K | 1.4M | 356.2M | 15.2M | 95.9% | 205 | 1.7h |
@@ -77,19 +77,19 @@ _13,702.8M total tokens processed. 96.5% cache hit rate._
 | gemini-4-hydrogen | 10 | 51K | 6K | 245K | 0 | 82.7% | 1 | 0.0h |
 | codex-auto-review | 5 | 17K | 569 | 33K | 0 | 65.7% | 3 | 0.0h |
 | openai/gpt-5.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **95,222** | **22.4M** | **61.0M** | **17,326.4M** | **600.6M** | **96.5%** | **2,127** | **—** |
+| **Total** | **95,235** | **22.4M** | **61.0M** | **17,330.4M** | **600.6M** | **96.5%** | **2,127** | **—** |
 
-_18,010.5M total tokens processed. 96.5% cache hit rate._
+_18,014.5M total tokens processed. 96.5% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Claude Code | 71,601 | 13,650.6M | 84,248 | 16,669.3M | 1,883 |
+| Claude Code | 71,515 | 13,638.0M | 84,261 | 16,673.3M | 1,883 |
 | OpenCode | 0 | 0 | 9,482 | 1,207.0M | 185 |
 | Codex | 768 | 51.8M | 1,482 | 133.8M | 58 |
 | Antigravity CLI (agy) | 10 | 303K | 10 | 303K | 1 |
-| **Total** | **72,379** | **13,702.8M** | **95,222** | **18,010.5M** | **2,127** |
+| **Total** | **72,293** | **13,690.2M** | **95,235** | **18,014.5M** | **2,127** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -110,7 +110,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-18 10:56 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-18 11:58 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
