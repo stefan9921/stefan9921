@@ -39,24 +39,24 @@ _Assistant session sources: Antigravity CLI (agy), Claude Code, Codex, OpenCode.
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 61,860 | 663K | 35.5M | 11,480.3M | 397.9M | 96.6% | 1,379 | 40.2h |
-| claude-fable-5-2 | 5,317 | 172K | 7.0M | 1,029.8M | 51.3M | 95.2% | 267 | 2.7h |
+| claude-opus-5-5 | 61,884 | 663K | 35.5M | 11,483.9M | 398.1M | 96.6% | 1,379 | 40.2h |
+| claude-fable-5-2 | 5,260 | 172K | 7.0M | 1,019.6M | 51.2M | 95.2% | 267 | 2.6h |
 | claude-sonnet-5-5 | 3,000 | 6K | 1.0M | 334.1M | 13.3M | 96.1% | 199 | 1.2h |
 | gpt-6.2-sol | 485 | 2.6M | 95K | 20.8M | 0 | 88.8% | 46 | 1.0h |
 | gpt-5.6-sol | 283 | 1.1M | 115K | 27.0M | 0 | 96.0% | 4 | 0.3h |
-| claude-haiku-5-5 | 154 | 316 | 421K | 2.8M | 2.5M | 52.7% | 16 | 0.1h |
+| claude-haiku-5-5 | 152 | 312 | 418K | 2.8M | 2.5M | 52.7% | 16 | 0.1h |
 | claude-fable-5-1 | 68 | 1K | 59K | 12.4M | 384K | 97.0% | 1 | 0.1h |
 | gemini-4-hydrogen | 10 | 51K | 6K | 245K | 0 | 82.7% | 1 | 0.0h |
 | claude-opus-4-8 | 1 | 2 | 3K | 18K | 42K | 30.3% | 1 | 0.0h |
-| **Total** | **71,178** | **4.6M** | **44.3M** | **12,907.8M** | **465.6M** | **96.5%** | **1,865** | **45.6h** |
+| **Total** | **71,143** | **4.6M** | **44.3M** | **12,901.2M** | **465.6M** | **96.5%** | **1,865** | **45.6h** |
 
-_13,422.5M total tokens processed. 96.5% cache hit rate._
+_13,415.8M total tokens processed. 96.5% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 72,213 | 685K | 42.1M | 13,956.5M | 463.8M | 96.8% | 1,431 | 48.2h |
+| claude-opus-5-5 | 72,237 | 685K | 42.1M | 13,960.1M | 463.9M | 96.8% | 1,431 | 48.2h |
 | claude-fable-5-2 | 7,141 | 176K | 9.9M | 1,551.7M | 66.4M | 95.9% | 279 | 4.3h |
 | claude-opus-4-7 | 4,244 | 7K | 3.3M | 548.9M | 29.5M | 94.9% | 61 | 66.5h |
 | claude-sonnet-5-5 | 3,414 | 7K | 1.4M | 356.2M | 15.2M | 95.9% | 205 | 1.7h |
@@ -77,19 +77,19 @@ _13,422.5M total tokens processed. 96.5% cache hit rate._
 | gemini-4-hydrogen | 10 | 51K | 6K | 245K | 0 | 82.7% | 1 | 0.0h |
 | codex-auto-review | 5 | 17K | 569 | 33K | 0 | 65.7% | 3 | 0.0h |
 | openai/gpt-5.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **95,438** | **22.4M** | **61.1M** | **17,371.8M** | **601.9M** | **96.5%** | **2,128** | **—** |
+| **Total** | **95,462** | **22.4M** | **61.1M** | **17,375.5M** | **602.1M** | **96.5%** | **2,128** | **—** |
 
-_18,057.4M total tokens processed. 96.5% cache hit rate._
+_18,061.3M total tokens processed. 96.5% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Claude Code | 70,400 | 13,370.3M | 84,464 | 16,716.3M | 1,884 |
+| Claude Code | 70,365 | 13,363.7M | 84,488 | 16,720.1M | 1,884 |
 | OpenCode | 0 | 0 | 9,482 | 1,207.0M | 185 |
 | Codex | 768 | 51.8M | 1,482 | 133.8M | 58 |
 | Antigravity CLI (agy) | 10 | 303K | 10 | 303K | 1 |
-| **Total** | **71,178** | **13,422.5M** | **95,438** | **18,057.4M** | **2,128** |
+| **Total** | **71,143** | **13,415.8M** | **95,462** | **18,061.3M** | **2,128** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -110,7 +110,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-19 08:31 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-19 09:33 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
