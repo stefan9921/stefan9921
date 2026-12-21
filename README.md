@@ -39,12 +39,12 @@ _Assistant session sources: Antigravity CLI (agy), Claude Code, Codex, OpenCode.
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 2,538 | 5K | 1.0M | 559.0M | 9.5M | 98.3% | 29 | 1.1h |
+| claude-opus-5-5 | 2,416 | 5K | 1.0M | 536.1M | 9.4M | 98.3% | 29 | 1.1h |
 | claude-fable-5-2 | 358 | 770 | 404K | 56.6M | 3.2M | 94.6% | 13 | 0.2h |
 | claude-haiku-5-5 | 21 | 46 | 26K | 787K | 290K | 73.0% | 3 | 0.0h |
-| **Total** | **2,917** | **6K** | **1.4M** | **616.4M** | **13.0M** | **97.9%** | **42** | **1.3h** |
+| **Total** | **2,795** | **6K** | **1.4M** | **593.6M** | **12.9M** | **97.9%** | **42** | **1.3h** |
 
-_630.9M total tokens processed. 97.9% cache hit rate._
+_608.0M total tokens processed. 97.9% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
@@ -121,7 +121,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-21 19:04 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-21 20:05 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
