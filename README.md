@@ -39,31 +39,31 @@ _Assistant session sources: Antigravity CLI (agy), Claude Code, Codex, OpenCode.
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 1,644 | 3K | 715K | 355.2M | 7.1M | 98.0% | 12 | 0.7h |
+| claude-opus-5-5 | 1,620 | 3K | 709K | 353.8M | 6.8M | 98.1% | 8 | 0.7h |
 | claude-opus-5-6 | 491 | 1K | 341K | 103.6M | 2.7M | 97.4% | 2 | 0.2h |
-| claude-fable-5-2 | 323 | 700 | 366K | 53.9M | 2.6M | 95.3% | 8 | 0.2h |
+| claude-fable-5-2 | 314 | 682 | 358K | 53.2M | 2.5M | 95.4% | 7 | 0.2h |
 | claude-haiku-5-5 | 19 | 42 | 24K | 782K | 268K | 74.5% | 3 | 0.0h |
-| **Total** | **2,477** | **5K** | **1.4M** | **513.5M** | **12.8M** | **97.6%** | **20** | **1.1h** |
+| **Total** | **2,444** | **5K** | **1.4M** | **511.5M** | **12.4M** | **97.6%** | **15** | **1.1h** |
 
-_527.8M total tokens processed. 97.6% cache hit rate._
+_525.4M total tokens processed. 97.6% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 52,381 | 642K | 29.3M | 9,486.8M | 330.3M | 96.6% | 1,221 | 32.0h |
-| claude-fable-5-2 | 4,011 | 169K | 5.1M | 776.5M | 44.5M | 94.6% | 223 | 1.8h |
-| claude-sonnet-5-5 | 2,739 | 5K | 959K | 308.5M | 11.8M | 96.3% | 184 | 1.1h |
+| claude-opus-5-5 | 51,645 | 641K | 28.9M | 9,345.4M | 325.9M | 96.6% | 1,199 | 31.6h |
+| claude-fable-5-2 | 3,971 | 169K | 5.1M | 771.0M | 44.4M | 94.5% | 222 | 1.8h |
+| claude-sonnet-5-5 | 2,673 | 5K | 933K | 300.9M | 11.6M | 96.3% | 181 | 1.1h |
 | claude-opus-5-6 | 491 | 1K | 341K | 103.6M | 2.7M | 97.4% | 2 | 0.2h |
-| gpt-6.2-sol | 424 | 2.3M | 81K | 16.9M | 0 | 87.9% | 42 | 0.9h |
+| gpt-6.2-sol | 415 | 2.2M | 79K | 16.5M | 0 | 88.0% | 41 | 0.9h |
 | gpt-5.6-sol | 222 | 754K | 83K | 20.4M | 0 | 96.4% | 4 | 0.1h |
 | claude-haiku-5-5 | 158 | 326 | 421K | 2.8M | 2.5M | 52.8% | 15 | 0.1h |
 | claude-fable-5-1 | 33 | 936 | 29K | 4.4M | 148K | 96.8% | 1 | 0.0h |
 | gemini-4-hydrogen | 10 | 51K | 6K | 245K | 0 | 82.7% | 1 | 0.0h |
 | claude-opus-4-8 | 1 | 2 | 3K | 18K | 42K | 30.3% | 1 | 0.0h |
-| **Total** | **60,470** | **3.9M** | **36.4M** | **10,720.5M** | **392.2M** | **96.4%** | **1,658** | **36.4h** |
+| **Total** | **59,619** | **3.8M** | **35.9M** | **10,565.6M** | **387.5M** | **96.4%** | **1,631** | **35.9h** |
 
-_11,153.1M total tokens processed. 96.4% cache hit rate._
+_10,993.0M total tokens processed. 96.4% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -99,11 +99,11 @@ _18,371.4M total tokens processed. 96.5% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Claude Code | 59,814 | 11,112.2M | 85,903 | 17,030.3M | 1,885 |
+| Claude Code | 58,972 | 10,952.5M | 85,903 | 17,030.3M | 1,885 |
 | OpenCode | 0 | 0 | 9,482 | 1,207.0M | 185 |
-| Codex | 646 | 40.5M | 1,482 | 133.8M | 58 |
+| Codex | 637 | 40.1M | 1,482 | 133.8M | 58 |
 | Antigravity CLI (agy) | 10 | 303K | 10 | 303K | 1 |
-| **Total** | **60,470** | **11,153.1M** | **96,877** | **18,371.4M** | **2,129** |
+| **Total** | **59,619** | **10,993.0M** | **96,877** | **18,371.4M** | **2,129** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -124,7 +124,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-23 12:26 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-23 13:28 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
