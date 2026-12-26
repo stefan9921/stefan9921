@@ -13,17 +13,17 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 0h | 46.4h | 308.9h | ~2513h* |
-| Input activity (Mac) | 0h | 22.5h | 127.6h | ~1765h* |
-| Interactive human attention | 0.0h | 25.6h | 158.2h | 372.1h |
-| Interactive AI generation | 0.4h | 3.8h | 73.2h | 234.7h |
+| Screen time (Mac) | 7.4h | 53h | 303.1h | ~2513h* |
+| Input activity (Mac) | 0.6h | 20.4h | 123.2h | ~1731h* |
+| Interactive human attention | 2.0h | 22.9h | 156.7h | 374.1h |
+| Interactive AI generation | 0.3h | 3.7h | 70.2h | 235.0h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 0.0h | 0.0h | 0.0h | 5.4h |
-| Additive observed work | 0.4h | 29.4h | 231.4h | 612.1h |
-| Interactive sessions | 4 | 8 | 1,324 | 2,113 |
+| Additive observed work | 2.3h | 26.6h | 226.9h | 614.5h |
+| Interactive sessions | 4 | 6 | 1,249 | 2,113 |
 | Worker sessions | 0 | 0 | 0 | 60 |
 
-_Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
+_Screen time from screen-time-history:daily-observations; collection status: ok, stale. *365-day estimate uses observed calendar coverage._
 
 _Input activity from macos-input-activity:idle-cutoff-300s (time from each keyboard, mouse or trackpad input until 5 idle minutes); collection status: ok. *365-day estimate uses sampled calendar coverage._
 
@@ -31,7 +31,7 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 263 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 264 days of local assistant session history (not extrapolated)._
 
 _Assistant session sources: Antigravity CLI (agy), Claude Code, Codex, OpenCode._
 
@@ -39,13 +39,13 @@ _Assistant session sources: Antigravity CLI (agy), Claude Code, Codex, OpenCode.
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 808 | 1K | 372K | 178.6M | 3.7M | 97.9% | 4 | 0.4h |
+| claude-opus-5-5 | 774 | 1K | 358K | 169.3M | 3.3M | 98.0% | 3 | 0.3h |
 | claude-opus-5-6 | 579 | 1K | 395K | 121.7M | 4.5M | 96.4% | 2 | 0.3h |
 | claude-fable-5-2 | 385 | 806 | 344K | 83.7M | 2.7M | 96.9% | 3 | 0.4h |
 | claude-haiku-5-5 | 9 | 20 | 5K | 82K | 67K | 55.1% | 1 | 0.0h |
-| **Total** | **1,781** | **4K** | **1.1M** | **384.2M** | **11.0M** | **97.2%** | **7** | **1.0h** |
+| **Total** | **1,747** | **3K** | **1.1M** | **374.8M** | **10.6M** | **97.2%** | **6** | **1.0h** |
 
-_396.4M total tokens processed. 97.2% cache hit rate._
+_386.6M total tokens processed. 97.2% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
@@ -124,7 +124,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-25 22:10 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-26 00:14 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

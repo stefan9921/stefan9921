@@ -1,10 +1,10 @@
 {
   "schema": "aidevops.total-contributions/v1",
   "user": "stefan9921",
-  "updated": "2026-12-25",
-  "through": "2026-12-24",
+  "updated": "2026-12-26",
+  "through": "2026-12-25",
   "metric": "GitHub contributionCalendar.totalContributions",
-  "total": 2483,
+  "total": 2490,
   "months": [
     {
       "month": "2025-01",
@@ -123,8 +123,8 @@
     },
     {
       "month": "2026-12",
-      "total": 506,
-      "cumulative": 2483
+      "total": 513,
+      "cumulative": 2490
     }
   ]
 }
