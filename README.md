@@ -13,7 +13,7 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 7.4h | 41h | 310.5h | ~2500h* |
+| Screen time (Mac) | 7.4h | 40.4h | 310.5h | ~2500h* |
 | Input activity (Mac) | 0.6h | 20.4h | 123.2h | ~1731h* |
 | Interactive human attention | 2.0h | 22.9h | 156.7h | 374.1h |
 | Interactive AI generation | 0.3h | 3.7h | 70.2h | 235.0h |
@@ -40,12 +40,12 @@ _Assistant session sources: Antigravity CLI (agy), Claude Code, Codex, OpenCode.
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-opus-5-6 | 656 | 1K | 452K | 134.9M | 5.0M | 96.4% | 2 | 0.3h |
-| claude-opus-5-5 | 649 | 1K | 299K | 141.4M | 2.6M | 98.2% | 3 | 0.3h |
-| claude-fable-5-2 | 322 | 674 | 256K | 68.2M | 2.5M | 96.3% | 3 | 0.3h |
-| claude-haiku-5-5 | 5 | 10 | 3K | 32K | 34K | 48.5% | 1 | 0.0h |
-| **Total** | **1,632** | **3K** | **1.0M** | **344.6M** | **10.3M** | **97.1%** | **6** | **0.9h** |
+| claude-opus-5-5 | 645 | 1K | 296K | 140.1M | 2.6M | 98.2% | 3 | 0.3h |
+| claude-fable-5-2 | 294 | 616 | 223K | 65.3M | 2.4M | 96.3% | 3 | 0.3h |
+| claude-haiku-5-5 | 2 | 4 | 1K | 3K | 14K | 18.5% | 1 | 0.0h |
+| **Total** | **1,597** | **3K** | **974K** | **340.4M** | **10.1M** | **97.1%** | **6** | **0.9h** |
 
-_355.9M total tokens processed. 97.1% cache hit rate._
+_351.5M total tokens processed. 97.1% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
@@ -123,7 +123,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-26 19:52 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-26 20:54 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
