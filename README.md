@@ -52,17 +52,17 @@ _347.7M total tokens processed. 97.1% cache hit rate._
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-opus-5-5 | 39,848 | 616K | 22.2M | 7,218.9M | 236.3M | 96.8% | 900 | 24.3h |
-| claude-fable-5-2 | 3,457 | 168K | 4.4M | 716.7M | 38.8M | 94.8% | 164 | 1.7h |
+| claude-fable-5-2 | 3,444 | 168K | 4.3M | 712.4M | 38.7M | 94.8% | 164 | 1.7h |
 | claude-sonnet-5-5 | 1,894 | 4K | 619K | 216.7M | 8.4M | 96.3% | 144 | 0.8h |
 | claude-opus-5-6 | 664 | 1K | 459K | 136.2M | 5.2M | 96.3% | 2 | 0.3h |
 | gpt-6.2-sol | 252 | 1.4M | 47K | 10.4M | 0 | 88.1% | 24 | 0.6h |
 | gpt-5.6-sol | 180 | 570K | 67K | 16.4M | 0 | 96.6% | 4 | 0.0h |
-| claude-haiku-5-5 | 87 | 184 | 118K | 1.3M | 1.0M | 56.1% | 13 | 0.0h |
+| claude-haiku-5-5 | 80 | 170 | 96K | 1.3M | 945K | 58.2% | 13 | 0.0h |
 | gemini-4-hydrogen | 10 | 51K | 6K | 245K | 0 | 82.7% | 1 | 0.0h |
 | claude-opus-4-8 | 1 | 2 | 3K | 18K | 42K | 30.3% | 1 | 0.0h |
-| **Total** | **46,393** | **2.8M** | **28.0M** | **8,317.0M** | **289.9M** | **96.6%** | **1,228** | **27.8h** |
+| **Total** | **46,373** | **2.8M** | **27.9M** | **8,312.7M** | **289.7M** | **96.6%** | **1,228** | **27.8h** |
 
-_8,637.8M total tokens processed. 96.6% cache hit rate._
+_8,633.3M total tokens processed. 96.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -98,11 +98,11 @@ _18,460.2M total tokens processed. 96.5% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Claude Code | 45,951 | 8,608.6M | 86,300 | 17,119.0M | 1,885 |
+| Claude Code | 45,931 | 8,604.1M | 86,300 | 17,119.0M | 1,885 |
 | OpenCode | 0 | 0 | 9,482 | 1,207.0M | 185 |
 | Codex | 432 | 28.9M | 1,482 | 133.8M | 58 |
 | Antigravity CLI (agy) | 10 | 303K | 10 | 303K | 1 |
-| **Total** | **46,393** | **8,637.8M** | **97,274** | **18,460.2M** | **2,129** |
+| **Total** | **46,373** | **8,633.3M** | **97,274** | **18,460.2M** | **2,129** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -123,7 +123,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-28 01:51 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-28 02:53 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
