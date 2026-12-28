@@ -41,10 +41,10 @@ _Assistant session sources: Antigravity CLI (agy), Claude Code, Codex, OpenCode.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-opus-5-6 | 1,129 | 2K | 875K | 244.2M | 7.4M | 97.1% | 2 | 0.5h |
 | claude-fable-5-2 | 236 | 490 | 175K | 53.5M | 1.4M | 97.4% | 2 | 0.3h |
-| claude-opus-5-5 | 25 | 58 | 9K | 3.0M | 578K | 84.0% | 3 | 0.0h |
-| **Total** | **1,390** | **3K** | **1.0M** | **300.8M** | **9.3M** | **97%** | **5** | **0.8h** |
+| claude-opus-5-5 | 16 | 38 | 7K | 1.9M | 249K | 88.5% | 1 | 0.0h |
+| **Total** | **1,381** | **3K** | **1.0M** | **299.7M** | **9.0M** | **97.1%** | **5** | **0.8h** |
 
-_311.2M total tokens processed. 97% cache hit rate._
+_309.8M total tokens processed. 97.1% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
@@ -122,7 +122,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-28 22:53 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-28 23:55 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
