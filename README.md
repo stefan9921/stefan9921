@@ -20,7 +20,7 @@
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 0.0h | 0.0h | 0.0h | 5.4h |
 | Additive observed work | 3.4h | 25.8h | 201.4h | 637.5h |
-| Interactive sessions | 5 | 9 | 871 | 2,116 |
+| Interactive sessions | 6 | 9 | 871 | 2,116 |
 | Worker sessions | 0 | 0 | 0 | 60 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
@@ -39,23 +39,23 @@ _Assistant session sources: Antigravity CLI (agy), Claude Code, Codex, OpenCode.
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-6 | 1,147 | 2K | 1.0M | 267.7M | 8.6M | 96.9% | 2 | 0.4h |
-| claude-fable-5-2 | 211 | 472 | 217K | 45.5M | 2.1M | 95.5% | 3 | 0.2h |
+| claude-opus-5-6 | 1,151 | 2K | 1.0M | 268.2M | 8.8M | 96.8% | 2 | 0.4h |
+| claude-fable-5-2 | 234 | 522 | 240K | 49.7M | 2.3M | 95.5% | 3 | 0.2h |
 | gemini-4-neon | 88 | 983K | 142K | 13.1M | 0 | 93.0% | 2 | 0.4h |
 | claude-opus-5-5 | 16 | 38 | 7K | 1.9M | 249K | 88.5% | 1 | 0.0h |
 | gemini-helium | 10 | 51K | 5K | 303K | 0 | 85.6% | 1 | 0.0h |
 | claude-haiku-5-5 | 3 | 6 | 2K | 14K | 9K | 59.7% | 1 | 0.0h |
-| **Total** | **1,475** | **1.0M** | **1.4M** | **328.6M** | **11.0M** | **96.5%** | **9** | **1.0h** |
+| **Total** | **1,502** | **1.0M** | **1.4M** | **333.4M** | **11.4M** | **96.4%** | **9** | **1.0h** |
 
-_342.2M total tokens processed. 96.5% cache hit rate._
+_347.4M total tokens processed. 96.4% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-opus-5-5 | 31,645 | 68K | 16.6M | 5,473.6M | 160.0M | 97.2% | 727 | 18.0h |
-| claude-fable-5-2 | 2,600 | 166K | 3.0M | 480.0M | 28.7M | 94.3% | 123 | 1.3h |
-| claude-opus-5-6 | 1,694 | 3K | 1.4M | 381.5M | 12.3M | 96.9% | 2 | 0.7h |
+| claude-fable-5-2 | 2,623 | 166K | 3.0M | 484.2M | 28.9M | 94.3% | 123 | 1.3h |
+| claude-opus-5-6 | 1,698 | 3K | 1.4M | 382.0M | 12.4M | 96.8% | 2 | 0.7h |
 | claude-sonnet-5-5 | 1,296 | 2K | 393K | 147.7M | 5.6M | 96.3% | 100 | 0.5h |
 | gpt-6.2-sol | 187 | 1.0M | 36K | 7.5M | 0 | 87.7% | 18 | 0.5h |
 | gpt-5.6-sol | 180 | 570K | 67K | 16.4M | 0 | 96.6% | 4 | 0.0h |
@@ -64,21 +64,21 @@ _342.2M total tokens processed. 96.5% cache hit rate._
 | gemini-4-hydrogen | 10 | 51K | 6K | 245K | 0 | 82.7% | 1 | 0.0h |
 | gemini-helium | 10 | 51K | 5K | 303K | 0 | 85.6% | 1 | 0.0h |
 | claude-opus-4-8 | 1 | 2 | 3K | 18K | 42K | 30.3% | 1 | 0.0h |
-| **Total** | **37,781** | **2.9M** | **21.9M** | **6,521.9M** | **207.5M** | **96.9%** | **971** | **21.4h** |
+| **Total** | **37,808** | **2.9M** | **21.9M** | **6,526.7M** | **207.9M** | **96.9%** | **971** | **21.4h** |
 
-_6,754.4M total tokens processed. 96.9% cache hit rate._
+_6,759.6M total tokens processed. 96.9% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-opus-5-5 | 73,003 | 687K | 42.4M | 14,127.7M | 467.4M | 96.8% | 1,431 | 48.6h |
-| claude-fable-5-2 | 7,692 | 177K | 10.4M | 1,670.1M | 70.7M | 95.9% | 280 | 4.8h |
+| claude-fable-5-2 | 7,715 | 177K | 10.4M | 1,674.4M | 70.9M | 95.9% | 280 | 4.8h |
 | claude-opus-4-7 | 4,244 | 7K | 3.3M | 548.9M | 29.5M | 94.9% | 61 | 66.5h |
 | claude-sonnet-5-5 | 3,414 | 7K | 1.4M | 356.2M | 15.2M | 95.9% | 205 | 1.7h |
 | gpt-5.5 | 2,709 | 15.0M | 709K | 211.1M | 0 | 93.3% | 78 | — |
 | claude-opus-4-6 | 2,598 | 4K | 1.6M | 395.3M | 15.8M | 96.1% | 42 | 12.5h |
-| claude-opus-5-6 | 1,694 | 3K | 1.4M | 381.5M | 12.3M | 96.9% | 2 | 0.7h |
+| claude-opus-5-6 | 1,698 | 3K | 1.4M | 382.0M | 12.4M | 96.8% | 2 | 0.7h |
 | gpt-5.6-sol | 758 | 2.5M | 309K | 83.7M | 0 | 97.0% | 8 | 0.6h |
 | claude-sonnet-5 | 632 | 1K | 270K | 65.9M | 1.4M | 97.8% | 3 | 0.2h |
 | gpt-6.2-sol | 485 | 2.6M | 95K | 20.8M | 0 | 88.8% | 46 | 1.0h |
@@ -96,19 +96,19 @@ _6,754.4M total tokens processed. 96.9% cache hit rate._
 | gemini-helium | 10 | 51K | 5K | 303K | 0 | 85.6% | 1 | 0.0h |
 | codex-auto-review | 5 | 17K | 569 | 33K | 0 | 65.7% | 3 | 0.0h |
 | openai/gpt-5.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **98,583** | **23.5M** | **63.6M** | **18,056.5M** | **622.3M** | **96.5%** | **2,132** | **—** |
+| **Total** | **98,610** | **23.5M** | **63.6M** | **18,061.3M** | **622.7M** | **96.5%** | **2,132** | **—** |
 
-_18,766.0M total tokens processed. 96.5% cache hit rate._
+_18,771.2M total tokens processed. 96.5% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Claude Code | 37,306 | 6,713.8M | 87,511 | 17,410.2M | 1,885 |
+| Claude Code | 37,333 | 6,718.9M | 87,538 | 17,415.4M | 1,885 |
 | OpenCode | 0 | 0 | 9,482 | 1,207.0M | 185 |
 | Codex | 367 | 25.7M | 1,482 | 133.8M | 58 |
 | Antigravity CLI (agy) | 108 | 14.9M | 108 | 14.9M | 4 |
-| **Total** | **37,781** | **6,754.4M** | **98,583** | **18,766.0M** | **2,132** |
+| **Total** | **37,808** | **6,759.6M** | **98,610** | **18,771.2M** | **2,132** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -129,7 +129,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-31 16:21 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-31 19:27 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
