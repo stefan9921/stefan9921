@@ -13,7 +13,7 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 12.6h | 104.3h | 307.9h | ~2602h* |
+| Screen time (Mac) | 12.6h | 104.2h | 320.5h | ~2613h* |
 | Input activity (Mac) | 0.1h | 21.1h | 117.3h | ~1674h* |
 | Interactive human attention | 2.2h | 23.8h | 143.7h | 395.9h |
 | Interactive AI generation | 0.1h | 3.9h | 51.6h | 238.5h |
@@ -129,7 +129,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2027-01-01 04:45 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2027-01-01 06:49 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
