@@ -39,15 +39,15 @@ _Assistant session sources: Antigravity CLI (agy), Claude Code, Codex, OpenCode.
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-6 | 1,189 | 2K | 1.1M | 274.5M | 9.0M | 96.8% | 2 | 0.4h |
+| claude-opus-5-6 | 1,166 | 2K | 1.1M | 271.1M | 8.8M | 96.8% | 2 | 0.4h |
 | claude-fable-5-2 | 209 | 472 | 214K | 41.2M | 2.0M | 95.2% | 3 | 0.2h |
 | gemini-4-neon | 88 | 983K | 142K | 13.1M | 0 | 93.0% | 2 | 0.4h |
 | claude-opus-5-5 | 16 | 38 | 7K | 1.9M | 249K | 88.5% | 1 | 0.0h |
 | gemini-helium | 10 | 51K | 5K | 303K | 0 | 85.6% | 1 | 0.0h |
 | claude-haiku-5-5 | 3 | 6 | 2K | 14K | 9K | 59.7% | 1 | 0.0h |
-| **Total** | **1,515** | **1.0M** | **1.5M** | **331.1M** | **11.4M** | **96.4%** | **9** | **1.0h** |
+| **Total** | **1,492** | **1.0M** | **1.4M** | **327.7M** | **11.2M** | **96.4%** | **9** | **1.0h** |
 
-_345.1M total tokens processed. 96.4% cache hit rate._
+_341.5M total tokens processed. 96.4% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
@@ -129,7 +129,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2027-01-02 02:30 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2027-01-02 05:35 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
